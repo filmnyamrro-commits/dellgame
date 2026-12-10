@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Chakra Petch', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: var(--font-body);
+    background-color: #08080a;
+    color: #f4f4f5;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes jumpscare-shake {
+  0% { transform: translate(0, 0) scale(1.06); }
+  15% { transform: translate(-14px, 10px) scale(1.12) rotate(-2deg); }
+  30% { transform: translate(16px, -12px) scale(1.18) rotate(2.5deg); }
+  45% { transform: translate(-12px, -8px) scale(1.14) rotate(-1.5deg); }
+  60% { transform: translate(14px, 12px) scale(1.2) rotate(2deg); }
+  75% { transform: translate(-10px, 6px) scale(1.12) rotate(-1deg); }
+  100% { transform: translate(0, 0) scale(1.08); }
+}
+
+.animate-jumpscare {
+  animation: jumpscare-shake 0.22s infinite linear;
+}
+
+@keyframes vhs-flicker {
+  0%, 100% { opacity: 0.06; }
+  50% { opacity: 0.11; }
+}
+
+.scanline-overlay {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.22) 3px,
+    rgba(0, 0, 0, 0.22) 4px
+  );
+  animation: vhs-flicker 0.18s infinite;
+}

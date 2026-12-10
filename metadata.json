@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft Backrooms: Escape the Entity",
+  "description": "A 3D voxel horror survival adventure game set in the Backrooms. Explore eerie corridors, collect hidden artifacts, evade terrifying entities, and find the exit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
